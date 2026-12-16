@@ -1,0 +1,6 @@
+{
+  "name": "local-mods",
+  "description": "Claude desktop theme mods by averde.",
+  "owner": { "name": "averde" },
+  "plugins": [{ "name": "zed-one", "source": "./", "description": "Zed One Dark and One Light theme for the Claude desktop app." }]
+}
